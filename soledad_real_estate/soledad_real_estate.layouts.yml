@@ -1,1 +1,23 @@
-
+soledad_landing:
+  label: 'Soledad landing page'
+  category: 'Soledad Real Estate'
+  template: layouts/soledad-landing/soledad-landing
+  library: soledad_real_estate/soledad-landing
+  default_region: main
+  icon_map:
+    - [header]
+    - [hero]
+    - [main]
+    - [sidebar]
+    - [footer]
+  regions:
+    header:
+      label: Header
+    hero:
+      label: Hero
+    main:
+      label: Main content
+    sidebar:
+      label: Sidebar
+    footer:
+      label: Footer
