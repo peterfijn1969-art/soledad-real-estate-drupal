@@ -1,1 +1,43 @@
+.layout-soledad-landing {
+  width: 100%;
+}
 
+.layout-region {
+  min-width: 0;
+}
+
+.layout-region--hero {
+  background: #f7f5f0;
+}
+
+.layout-soledad-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 64px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.layout-region--sidebar {
+  border-left: 1px solid #e7e3dc;
+  padding-left: 28px;
+}
+
+.layout-region--footer {
+  background: #202522;
+  color: #fff;
+  padding: 55px 24px;
+}
+
+@media (max-width: 800px) {
+  .layout-soledad-content {
+    display: block;
+    padding: 45px 16px;
+  }
+
+  .layout-region--sidebar {
+    border: 0;
+    padding: 35px 0 0;
+  }
+}
