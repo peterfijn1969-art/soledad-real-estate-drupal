@@ -1,0 +1,17 @@
+name: Soledad Real Estate
+type: theme
+base theme: stable9
+core_version_requirement: ^10 || ^11
+description: 'A clean editorial real-estate theme inspired by the Soledad Real Estate demo.'
+package: Custom
+libraries:
+  - soledad_real_estate/global
+regions:
+  topbar: Top bar
+  header: Header
+  primary_menu: Primary menu
+  hero: Hero
+  highlighted: Highlighted
+  content: Content
+  sidebar: Sidebar
+  footer: Footer
