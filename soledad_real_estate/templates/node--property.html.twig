@@ -1,1 +1,35 @@
+<article{{ attributes.addClass('property-card') }}>
+  {% if content.field_image %}
+    <a class="property-image" href="{{ url }}">
+      {{ content.field_image }}
+    </a>
+  {% endif %}
 
+  <div class="property-body">
+    {% if content.field_status %}
+      <div class="property-status">{{ content.field_status }}</div>
+    {% endif %}
+
+    <h2 class="property-title">
+      <a href="{{ url }}">{{ label }}</a>
+    </h2>
+
+    {% if content.field_location %}
+      <div class="property-location">{{ content.field_location }}</div>
+    {% endif %}
+
+    {% if content.field_price %}
+      <div class="property-price">{{ content.field_price }}</div>
+    {% endif %}
+
+    <div class="property-meta">
+      {% if content.field_bedrooms %}
+        <span>{{ content.field_bedrooms }} slaapkamers</span>
+      {% endif %}
+
+      {% if content.field_area %}
+        <span>{{ content.field_area }} m²</span>
+      {% endif %}
+    </div>
+  </div>
+</article>
